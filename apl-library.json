@@ -1,20 +1,20 @@
 {
-  "name": "commit_check",
-  "package": "commit-check",
-  "version": "1.0.0",
-  "title": "مكتبة commit_check — مكتبة commit_check للغة APL للغة APL",
-  "description": "مكتبة commit_check للغة APL. كلمات عربية للغة APL تلف حزمة commit_check.",
-  "entry": "commit_check_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "commit-check"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "commit_check"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-commit_check"
+ "name": "commit_check",
+ "package": "commit-check",
+ "version": "1.0.0",
+ "title": "مكتبة commit_check للغة APL",
+ "description": "مكتبة commit_check للغة APL. كلمات عربية للغة APL تلف حزمة commit_check.",
+ "entry": "commit_check_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "commit-check"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "commit_check"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-commit_check"
 }
